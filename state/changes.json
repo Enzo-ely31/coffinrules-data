@@ -1,37 +1,60 @@
 {
  "changed": {
+  "AD": [
+   "https://www.sanidad.gob.es/areas/sanidadExterior/controlHS/trasladoIntCad.htm"
+  ],
   "AF": [
    "https://www.gov.uk/foreign-travel-advice/afghanistan"
   ],
-  "AU": [
-   "https://www.legislation.gov.au/F2026L01166/asmade"
+  "AR": [
+   "https://cnyor.cancilleria.gob.ar/en/repatriation-human-remains-argentina-0",
+   "https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Emergencia+Consular&scco=Argentina&scd=40&scs=Traslado+de+restos+mortales"
+  ],
+  "AS": [
+   "https://www.cdc.gov/importation/human-remains/index.html"
   ],
   "BF": [
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
+  ],
+  "BG": [
+   "https://mfa.bg/en/services-travel/consular-services/death-abroad"
   ],
   "BH": [
    "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1259"
   ],
   "BJ": [
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
   "BL": [
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706?lang=en"
   ],
-  "BM": [
-   "https://www.gov.bm/articles/birth-and-death-registration"
-  ],
-  "BW": [
-   "https://dailynews.gov.bw/news-detail/77075"
-  ],
   "BY": [
    "https://www.gov.uk/foreign-travel-advice/belarus"
   ],
+  "CH": [
+   "https://www.ag.ch/de/themen/gesundheit/gesundheitsversorgung/bestattungswesen/ueberfuehrung"
+  ],
   "CI": [
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
   "CN": [
    "https://www.eoibeijing.gov.in/page/death-cases/"
+  ],
+  "CZ": [
+   "https://mzv.gov.cz/jnp/cz/zahranicni_vztahy/vyrocni_zpravy_a_dokumenty/poskytnute_informace/preprava_lidskych_pozustatku.html",
+   "https://portal.gov.cz/sluzby-vs/umrti-obcana-cr-vzahranici-S10378"
+  ],
+  "DE": [
+   "https://www.stuttgart.de/organigramm/leistungen/leichenpass-beantragen"
+  ],
+  "DJ": [
+   "https://www.gov.uk/world/djibouti"
+  ],
+  "DO": [
+   "https://usa.mirex.gob.do/consular/new-york/traducciones/"
   ],
   "DZ": [
    "https://algerian-consulate.org.uk/civil-status/death-transfer-of-corpse"
@@ -39,12 +62,14 @@
   "EG": [
    "https://egyptembassy.net/consular-services/civil-affairs/death-certificate/"
   ],
+  "ES": [
+   "https://www.sanidad.gob.es/en/areas/sanidadExterior/controlHS/trasladoIntCad.htm"
+  ],
+  "FJ": [
+   "https://www.foreignaffairs.gov.fj/?p=38708"
+  ],
   "FR": [
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
-  ],
-  "GB": [
-   "https://www.gov.scot/publications/certification-death-scotland-act-2011-statutory-guidance-2/pages/3/",
-   "https://www.gov.uk/government/publications/general-aviation-operators-and-pilots-notification-of-flights"
   ],
   "GF": [
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706?lang=en"
@@ -57,23 +82,26 @@
   ],
   "GN": [
    "https://gn.diplomatie.gouv.fr/fr/urgence-difficulte/accident-hospitalisation-et-deces",
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
   "GP": [
-   "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706?lang=en"
   ],
-  "GT": [
-   "https://agn.gt/publican-reglamento-para-cementerios-y-el-manejo-de-cadaveres/"
+  "GU": [
+   "https://www.cdc.gov/importation/human-remains/index.html"
   ],
   "HN": [
    "http://www.consuladohondurasmadrid.es/repatriaciones/"
   ],
+  "HT": [
+   "https://www.haiti.org/transporting-human-remains-from-the-united-states-to-haiti/"
+  ],
   "IQ": [
-   "https://iraqiembassy.us/?p=1085",
    "https://mofa.gov.iq/losangeles/?p=2387"
   ],
   "IR": [
+   "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-04-r2",
    "https://www.gov.uk/foreign-travel-advice/iran"
   ],
   "IS": [
@@ -83,9 +111,7 @@
    "https://www.cspd.gov.jo/EN/ListDetails/Services__Guide/45/2"
   ],
   "KE": [
-   "https://kenyaembassydc.org/transdeceased",
-   "https://www.kenyahighcom.org.uk/news/protocol-for-repatriation-of-covid-19-related-human-remains-to-kenya",
-   "https://www.kenyahighcom.org.uk/transportation-of-the-remains-of-a-deceased-kenyan"
+   "https://kenyaembassydc.org/transdeceased"
   ],
   "KH": [
    "https://www.cambodiaembassycbr.org/travel-with-human-ashes"
@@ -96,13 +122,15 @@
   "KW": [
    "https://www.gov.uk/foreign-travel-advice/kuwait"
   ],
-  "LU": [
-   "https://wetten.overheid.nl/BWBR0009080/"
+  "LC": [
+   "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/public-health-(transportation-of-human-remains)-regulations-section-9-(statutory-instruments-19-1978-and-31-2020)",
+   "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-8a"
   ],
   "LV": [
    "https://www.vestnesis.lv/ta/id/113048"
   ],
   "LY": [
+   "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2017-02r20",
    "https://www.gov.uk/foreign-travel-advice/libya"
   ],
   "MC": [
@@ -112,49 +140,54 @@
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706?lang=en"
   ],
   "ML": [
-   "https://ml.diplomatie.gouv.fr/urgence-difficulte/accident-hospitalisation-et-deces",
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
+  ],
+  "MP": [
+   "https://www.cdc.gov/importation/human-remains/index.html"
   ],
   "MQ": [
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706?lang=en"
   ],
   "MR": [
    "https://mr.diplomatie.gouv.fr/fr/urgence-difficulte/accident-hospitalisation-et-deces",
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
-  "MS": [
-   "https://www.gov.ms/government/ministries/ministry-of-health-and-social-services/"
+  "MV": [
+   "https://www.gov.uk/world/maldives"
   ],
   "NC": [
    "https://demarche.numerique.gouv.fr/commencer/demande-de-laissez-passer-mortuaire-ou-d-autorisat"
   ],
   "NE": [
    "https://www.gov.uk/foreign-travel-advice/niger",
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
-  "NG": [
-   "https://www.nigeriaconsulateatlanta.org/requirements-for-shipping-human-remains-to-nigeria/"
-  ],
-  "NL": [
-   "https://wetten.overheid.nl/BWBR0005009/",
-   "https://wetten.overheid.nl/BWBR0009080/"
-  ],
-  "NO": [
-   "https://lovdata.no/dokument/SF/forskrift/1998-04-03-327"
+  "NP": [
+   "https://us.nepalembassy.gov.np/pages/other-services-11/"
   ],
   "OM": [
    "https://www.fm.gov.om/ar/citizens/consular-services/",
    "https://www.fm.gov.om/en/missions/om-in-mumbai-cg/",
    "https://www.indemb-oman.gov.in/page/death-cases/"
   ],
+  "PH": [
+   "https://www.gov.uk/government/publications/philippines-bereavement-pack/philippines-bereavement-guide"
+  ],
+  "PR": [
+   "https://www.cdc.gov/importation/human-remains/index.html"
+  ],
   "PS": [
+   "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-08-r3",
+   "https://www.easa.europa.eu/en/information-note-threat-and-risk-situation-airspace-israel-fir-tel-aviv-llll",
    "https://www.gov.uk/foreign-travel-advice/the-occupied-palestinian-territories"
   ],
   "QA": [
    "https://www.gov.uk/foreign-travel-advice/qatar"
   ],
   "RE": [
-   "https://www.service-public.gouv.fr/particuliers/vosdroits/F14935",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
   "SA": [
@@ -164,13 +197,18 @@
   "SD": [
    "https://www.gov.uk/foreign-travel-advice/sudan"
   ],
-  "SK": [
-   "https://static.slov-lex.sk/static/SK/ZZ/2010/131/20260715.html"
+  "SE": [
+   "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/begravningsforordning-19901147_sfs-1990-1147/"
+  ],
+  "SG": [
+   "https://www.nea.gov.sg/our-services/after-death/post-death-matters/e-services",
+   "https://www.nea.gov.sg/our-services/after-death/post-death-matters/when-death-occurs/overseas"
   ],
   "SM": [
    "https://www.gov.uk/foreign-travel-advice/san-marino"
   ],
   "SN": [
+   "https://www.iledefrance.ars.sante.fr/certificat-de-non-epidemie-lors-dun-transfert-dun-corps-ou-des-cendres-dun-defunt",
    "https://www.service-public.gouv.fr/particuliers/vosdroits/F35706"
   ],
   "SO": [
@@ -188,19 +226,15 @@
   "TL": [
    "https://en.tatoli.tl/2026/01/09/body-of-timorese-worker-who-died-at-sea-in-south-korea-returned-to-family/10/"
   ],
-  "TT": [
-   "https://foreign.gov.tt/services/death-overseas/"
+  "US": [
+   "https://www.cdc.gov/importation/human-remains/index.html"
   ],
   "VI": [
-   "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-F/part-71/subpart-A/section-71.1",
-   "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-F/part-71/subpart-F/section-71.55"
+   "https://www.cdc.gov/importation/human-remains/index.html"
   ],
   "VN": [
    "https://vietnamembassy-usa.org/consular/permit-transport-remains-and-dead-bodies-vietnam",
    "https://vietnamembassydelhi.in/cremated-remains-dead-body-to-vietnam/"
-  ],
-  "WF": [
-   "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507"
   ],
   "YE": [
    "https://www.gov.uk/foreign-travel-advice/yemen"
@@ -210,33 +244,25 @@
   ]
  },
  "failed": {
+  "https://ajman.ae/en/node/277": "<urlopen error timed out>",
   "https://consul.mn/": "HTTP Error 523: <none>",
+  "https://consulmex.sre.gob.mx/seattle/index.php/es/proteccion/repatriacion-de-restos": "HTTP Error 404: Not Found",
+  "https://dailynews.gov.bw/news-detail/77075": "<urlopen error [Errno 111] Connection refused>",
   "https://e-laws.botswanalaws.com/?p=36565": "<urlopen error [Errno -2] Name or service not known>",
+  "https://embassies.gov.il/oslo/ConsularServices/Pages/Burial-Services.aspx": "HTTP Error 404: Not Found",
   "https://environmentalhealth.gov.mt/en/?p=5169": "HTTP Error 403: Forbidden",
   "https://environmentalhealth.gov.mt/en/ehs/phs/repatriation-of-human-remains/": "HTTP Error 403: Forbidden",
-  "https://france.diplomatie.gouv.ci/visa.php?num=5": "HTTP Error 503: Service Unavailable",
   "https://gov.ky/documents/35692/1098353/Importation+of+Human+Remains+Request+Form+V3.doc.pdf/2302364a-576c-fb4a-08ff-c585ad9d1862": "HTTP Error 404: Not Found",
   "https://legislatie.just.ro/Public/DetaliiDocument/159790": "Remote end closed connection without response",
   "https://londres.consuladoportugal.mne.gov.pt/pt/assuntos-consulares/quero-tratar-de/registo-de-obito": "HTTP Error 403: Forbidden",
-  "https://malaysia.highcommission.gov.au/files/klpr/Death%20in%20Malaysia.docx": "HTTP Error 520: <none>",
   "https://misiones.cubaminrex.cu/es/canada/servicios-consulares": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
   "https://misiones.cubaminrex.cu/es/mexico/servicios-consulares": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+  "https://ml.diplomatie.gouv.fr/urgence-difficulte/accident-hospitalisation-et-deces": "HTTP Error 403: Forbidden",
   "https://mofa.gov.pk/doha-welfare": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
   "https://namibiaembassyusa.org/consular-services/": "HTTP Error 403: Forbidden",
   "https://new-delhi.embassy.qa/en/services/consular-services": "<urlopen error timed out>",
-  "https://nigeriahcottawa.ca/?p=2622": "HTTP Error 403: Forbidden",
-  "https://portal.gov.cz/en/rozcestniky/repatriation-of-bodies-RZC-41": "<urlopen error timed out>",
-  "https://portal.gov.cz/sluzby-vs/umrti-obcana-cr-vzahranici-S10378": "<urlopen error timed out>",
   "https://rree.gob.sv/cancilleria-informa-sobre-el-apoyo-y-las-gestiones-que-realiza-en-atencion-a-solicitudes-de-repatriacion-de-salvadorenos-fallecidos-en-el-exterior/": "HTTP Error 403: Forbidden",
-  "https://www.argentina.gob.ar/normativa/nacional/decisi%C3%B3n_administrativa-837-2022-370384/texto": "HTTP Error 502: Bad Gateway",
-  "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/public-health-(transportation-of-human-remains)-regulations-section-9-(statutory-instruments-19-1978-and-31-2020)": "<urlopen error timed out>",
-  "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-3-14": "<urlopen error timed out>",
-  "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-4-02": "<urlopen error timed out>",
-  "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-5-18": "<urlopen error timed out>",
-  "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-8a": "<urlopen error timed out>",
-  "https://www.exteriores.gob.es/Consulados/buenosaires/es/ServiciosConsulares/Paginas/index.aspx?scca=Emergencia+Consular&scco=Argentina&scd=40&scs=Traslado+de+restos+mortales": "HTTP Error 503: 504",
-  "https://www.gob.pe/institucion/dirislimacentro/pages/83659-autorizacion-sanitaria-para-traslado-de-cadaver-o-restos-humanos": "The read operation timed out",
-  "https://www.gov.je/Government/Departments/JusticeHomeAffairs/OfficeSuperintendentRegistrar/RegistrationOfDeaths/Pages/home.aspx": "The read operation timed out",
+  "https://www.argentina.gob.ar/normativa/nacional/decisi%C3%B3n_administrativa-837-2022-370384/texto": "HTTP Error 500: Internal Server Error",
   "https://www.gov.me/en/article/other-consular-services": "<urlopen error timed out>",
   "https://www.health.gov.au/topics/communicable-diseases/biosecurity/importing-human-remains": "The read operation timed out",
   "https://www.konsolosluk.gov.tr/Procedure/Index": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily",
@@ -257,7 +283,6 @@
   "https://www.paclii.org/vu/legis/consol_act/pha126/": "HTTP Error 403: Forbidden",
   "https://www.sz.gov.cn/szzt2010/zdlyzl/ggsy/mzxx/bzgl/zcfg/content/post_1320025.html": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>",
   "https://www.sz.gov.cn/szzt2010/zdlyzl/ggsy/mzxx/bzgl/zcfg/content/post_1320171.html": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>",
-  "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2017-01-2417": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>",
-  "https://www.zimembassyberlin.gov.zw/?p=795": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+  "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2017-01-2417": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>"
  }
 }
